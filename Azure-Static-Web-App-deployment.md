@@ -18,269 +18,89 @@ Searching Azure docs for Static Web App deployment
 
 https://learn.microsoft.com/en-us/azure/static-web-apps/deploy-react
 
-[
+https://docs.github.com/en/actions/how-tos/deploy/deploy-to-third-party-platforms/azure-static-web-app
 
-![](https://www.google.com/s2/favicons?domain=https://docs.github.com&sz=32)
+https://github.com/Azure/static-web-apps-deploy
 
-docs.github.com
+https://www.google.com/s2/favicons?domain=https://docs.azure.cn&sz=32
 
-](https://docs.github.com/en/actions/how-tos/deploy/deploy-to-third-party-platforms/azure-static-web-app)
-
-[
-
-![](https://www.google.com/s2/favicons?domain=https://github.com&sz=32)
-
-github.com
-
-](https://github.com/Azure/static-web-apps-deploy)
-
-![](https://www.google.com/s2/favicons?domain=https://medium.com&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://docs.azure.cn&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://create-react-app.dev&sz=32)
-
-5 more
 
 To deploy a React app to Azure Static Web Apps, I'll provide step-by-step instructions for both the Azure portal and CLI. This includes app location, API location, and output folder settings. I'll also explain how GitHub Actions workflow is created. I’ll share the GitHub Actions workflow example, troubleshoot tips, and helpful references from GitHub and Microsoft Docs.
 
 Searching for Azure Static Web Apps GitHub Action secrets
 
-[
+https://learn.microsoft.com/en-us/azure/static-web-apps/build-configuration
 
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com&sz=32)
+https://docs.github.com/en/actions/how-tos/deploy/deploy-to-third-party-platforms/azure-static-web-app
 
-learn.microsoft.com
-
-](https://learn.microsoft.com/en-us/azure/static-web-apps/build-configuration)
-
-[
-
-![](https://www.google.com/s2/favicons?domain=https://docs.github.com&sz=32)
-
-docs.github.com
-
-](https://docs.github.com/en/actions/how-tos/deploy/deploy-to-third-party-platforms/azure-static-web-app)
-
-[
-
-![](https://www.google.com/s2/favicons?domain=https://github.com&sz=32)
-
-github.com
-
-](https://github.com/Azure/static-web-apps/issues/1591)
-
-![](https://www.google.com/s2/favicons?domain=https://stackoverflow.com&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://www.bswanson.dev&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://www.daveabrock.com&sz=32)
-
-5 more
-
-I
+https://github.com/Azure/static-web-apps/issues/1591
 
 Searching resources for deploying React app step-by-step
 
-[
-
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com&sz=32)
-
-learn.microsoft.com
-
-](https://learn.microsoft.com/en-us/azure/static-web-apps/deploy-react)
+https://learn.microsoft.com/en-us/azure/static-web-apps/deploy-react
 
 The deployment documentation provides clear steps for using the portal, with values specified. I’ll include the correct build configuration page as a reliable citation too. It seems important to open these sources to give precise and accurate resources for the user, including essential settings and configurations.
 
 Opening and citing portal and build configuration pages
 
-[
-
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com&sz=32)
-
-learn.microsoft.com
-
-](https://learn.microsoft.com/en-us/azure/static-web-apps/build-configuration)
-
-The
+https://learn.microsoft.com/en-us/azure/static-web-apps/build-configuration
 
 Opening GitHub docs for GitHub Actions workflow
 
-[
+https://www.google.com/s2/favicons?domain=https://docs.github.com&sz=32
 
-![](https://www.google.com/s2/favicons?domain=https://docs.github.com&sz=32)
-
-docs.github.com
-
-](https://docs.github.com/en/actions/how-tos/deploy/deploy-to-third-party-platforms/azure-static-web-app)
-
-I
+https://docs.github.com/en/actions/how-tos/deploy/deploy-to-third-party-platforms/azure-static-web-app
 
 Opening CLI Quickstart for Azure Static Web Apps
 
-[
-
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com&sz=32)
-
-learn.microsoft.com
-
-](https://learn.microsoft.com/en-us/azure/static-web-apps/get-started-cli)
+https://learn.microsoft.com/en-us/azure/static-web-apps/get-started-cli
 
 I'll walk through the steps for deploying a React app using Azure CLI. First, prepare the repo, ensuring it has the correct scripts for React or Vite. Then, use the Azure Portal to create the Static Web App, and note that GitHub Actions workflow is created. I'll also share troubleshooting tips related to Node version and build commands.
 
 Searching Azure CLI static web app creation examples
 
-[
+https://learn.microsoft.com/en-us/cli/azure/staticwebapp?view=azure-cli-latest
 
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com&sz=32)
+https://www.dotnetthailand.com/cloud-hosting/azure/azure-static-web-apps/
 
-learn.microsoft.com
+https://azure.github.io/static-web-apps-cli/docs/cli/swa-deploy
 
-](https://learn.microsoft.com/en-us/cli/azure/staticwebapp?view=azure-cli-latest)
 
-[
-
-![](https://www.google.com/s2/favicons?domain=https://www.dotnetthailand.com&sz=32)
-
-www.dotnetthailand.com
-
-](https://www.dotnetthailand.com/cloud-hosting/azure/azure-static-web-apps/)
-
-[
-
-![](https://www.google.com/s2/favicons?domain=https://azure.github.io&sz=32)
-
-azure.github.io
-
-](https://azure.github.io/static-web-apps-cli/docs/cli/swa-deploy)
-
-![](https://www.google.com/s2/favicons?domain=https://docs.azure.cn&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://stackoverflow.com&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://schutten.cloud&sz=32)
-
-9 more
-
-When
 
 Configuring CLI, Deployment Tokens, and Documentation Steps
 
-[
-
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com&sz=32)
-
-learn.microsoft.com
-
-](https://learn.microsoft.com/en-us/azure/static-web-apps/deployment-token-management)
+https://learn.microsoft.com/en-us/azure/static-web-apps/deployment-token-management
 
 I should mention the production branch for deployments and preview environments for pull requests. It's also important to include information on configuring routes in `staticwebapp.config.json` for SPA fallback, as many React apps require this for client-side routing. I'll check the docs to confirm these details.
 
 Searching Azure SWA docs for SPA fallback configuration
 
-[
+https://learn.microsoft.com/en-us/azure/static-web-apps/configuration
 
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com&sz=32)
+https://github.com/Azure/static-web-apps/issues/438
 
-learn.microsoft.com
+https://stackoverflow.com/questions/66110316/azure-static-app-route-configuration-with-react-router
 
-](https://learn.microsoft.com/en-us/azure/static-web-apps/configuration)
-
-[
-
-![](https://www.google.com/s2/favicons?domain=https://github.com&sz=32)
-
-github.com
-
-](https://github.com/Azure/static-web-apps/issues/438)
-
-[
-
-![](https://www.google.com/s2/favicons?domain=https://stackoverflow.com&sz=32)
-
-stackoverflow.com
-
-](https://stackoverflow.com/questions/66110316/azure-static-app-route-configuration-with-react-router)
-
-![](https://www.google.com/s2/favicons?domain=https://www.azurestaticwebapps.dev&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://dev.to&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://medium.com&sz=32)
-
-4 more
 
 It’s a good idea to recommend creating a `staticwebapp.config.json` file with the navigationFallback set to rewrite to `index.html` and excluding static files. I should also include steps for setting environment variables and secrets—using Azure Portal Configuration or GitHub secrets for deployment tokens, and app settings under Configuration in Azure Portal.
 
 Searching Azure Static Web Apps environment variables setup
 
-[
+https://learn.microsoft.com/en-us/azure/static-web-apps/application-settings
 
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com&sz=32)
+https://azure.github.io/static-web-apps-cli/docs/cli/env-vars/
 
-learn.microsoft.com
-
-](https://learn.microsoft.com/en-us/azure/static-web-apps/application-settings)
-
-[
-
-![](https://www.google.com/s2/favicons?domain=https://azure.github.io&sz=32)
-
-azure.github.io
-
-](https://azure.github.io/static-web-apps-cli/docs/cli/env-vars/)
-
-[
-
-![](https://www.google.com/s2/favicons?domain=https://stackoverflow.com&sz=32)
-
-stackoverflow.com
-
-](https://stackoverflow.com/questions/65749078/azure-static-web-app-environment-variable)
-
-![](https://www.google.com/s2/favicons?domain=https://www.youtube.com&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://docs.azure.cn&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://www.azurestaticwebapps.dev&sz=32)
-
-4 more
+https://stackoverflow.com/questions/65749078/azure-static-web-app-environment-variable
 
 I should mention that for front-end build time variables, they can be set in the GitHub workflow environment or in the build configuration. Note that Create React App requires environment variables to be prefixed with `REACT_APP_`. Also, it'll be important to distinguish between build-time and runtime variables.
 
 Searching for REACT\_APP\_ environment variables in Azure
 
-[
+https://learn.microsoft.com/en-us/answers/questions/1365750/to-access-react-app-%2A-environment-variables-within
 
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com&sz=32)
+https://medium.com/%40jamescori/azure-static-site-deployment-with-environment-variables-8882c33bd426
 
-learn.microsoft.com
-
-](https://learn.microsoft.com/en-us/answers/questions/1365750/to-access-react-app-%2A-environment-variables-within)
-
-[
-
-![](https://www.google.com/s2/favicons?domain=https://medium.com&sz=32)
-
-medium.com
-
-](https://medium.com/%40jamescori/azure-static-site-deployment-with-environment-variables-8882c33bd426)
-
-[
-
-![](https://www.google.com/s2/favicons?domain=https://stackoverflow.com&sz=32)
-
-stackoverflow.com
-
-](https://stackoverflow.com/questions/76212675/how-do-i-correctly-and-securely-set-environment-variables-for-an-azure-swa-hos)
-
-![](https://www.google.com/s2/favicons?domain=https://create-react-app.dev&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://www.youtube.com&sz=32)
-
-![](https://www.google.com/s2/favicons?domain=https://github.com&sz=32)
-
-4 more
+https://stackoverflow.com/questions/76212675/how-do-i-correctly-and-securely-set-environment-variables-for-an-azure-swa-hos
 
 For React front-end build time variables, these should be injected during the build step via GitHub Actions or .env files. Azure Portal environment variables are for APIs, not front-end. We should explicitly state this distinction, cite the relevant resources, and provide examples for setting up the app, both via GUI and CLI. We'll ensure these details fit within five citations.
 
