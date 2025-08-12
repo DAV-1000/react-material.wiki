@@ -16,13 +16,7 @@ I'll assume we’re dealing with either a CRA or Vite React app. I’ll lay out 
 
 Searching Azure docs for Static Web App deployment
 
-[
-
-![](https://www.google.com/s2/favicons?domain=https://learn.microsoft.com&sz=32)
-
-learn.microsoft.com
-
-](https://learn.microsoft.com/en-us/azure/static-web-apps/deploy-react)
+https://learn.microsoft.com/en-us/azure/static-web-apps/deploy-react
 
 [
 
