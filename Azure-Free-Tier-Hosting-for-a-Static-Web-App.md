@@ -1,5 +1,4 @@
-# Azure Free Tier Hosting for a Static Web App
- 
+
 **Created:** 7/30/2025 13:09  
 **Updated:** 7/30/2025 17:04  
 **Exported:** 8/13/2025 10:12   
