@@ -1,5 +1,3 @@
-# Google pages explanation
-  
 **Created:** 8/13/2025 11:24  
 **Updated:** 8/13/2025 12:54  
 **Exported:** 8/14/2025 14:20  
@@ -792,7 +790,8 @@ npm run deploy
 
 If you want, I can also show a **TypeScript-friendly helper function** so you can always fetch assets relative to `BASE_URL` without rewriting all fetch calls. This is nice for a blog with multiple JSON or image files. Do you want me to do that?
 
-
+The deployed site is here:
+[https://dav-1000.github.io/react-material/](https://dav-1000.github.io/react-material/)
 
 ---
 Powered by [ChatGPT Exporter](https://www.chatgptexporter.com)
